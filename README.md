@@ -56,7 +56,8 @@ src/
     input.ts        Keyboard, mouse and touch commands
     renderer.ts     Canvas 2D original procedural artwork and effects
     audio.ts        Procedural sound effects (Web Audio)
-    main.ts         Local game loop, HUD, pause, persistence
+    session.ts      Local simulation adapter / future remote session boundary
+    main.ts         Game loop, HUD, pause, persistence
     style.css       Responsive interface
 tests/
   simulation.test.ts
